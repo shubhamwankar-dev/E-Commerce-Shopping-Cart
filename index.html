@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- TAILWIND CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--  -->
+
+    <!-- CSS LINK'S -->
+    <link rel="stylesheet" href="./style.css" />
+    <!--  -->
+
+    <title>Tailwind Project</title>
+  </head>
+  <body>
+    <div
+      class="container w-[25rem] m-auto sm:w-[45rem] md:w-[75rem] m-auto xl:w-[85rem] m-auto p-5"
+    >
+      <header class="flex justify-between items-center mb-15">
+        <div class="flex items-center gap-3 md:gap-4">
+          <img
+            src="./logo.png"
+            alt="girl portrait"
+            class="w-14 md:w-20 xl:w-16 animate-spin"
+          />
+          <h2
+            class="text-[1.1rem] md:text-[2rem] lg:text-[1.4rem] xl:text-[1.6rem]"
+          >
+            ELEGANT SHOP
+          </h2>
+        </div>
+
+        <div>
+          <button
+            class="text-[1.3rem] py-[0.4rem] px-[0.8rem] border-none rounded-2xl bg-yellow-600 md:text-[2.1rem] lg:text-[1.6rem] xl:text-[1.4rem] animate-pulse"
+          >
+            Cart (5)
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <h2
+          class="text-[1.2rem] md:text-[2.4rem] lg:text-4xl text-yellow-300 uppercase mt-20"
+        >
+          Elegant clothing for everyone
+        </h2>
+        <section
+          class="grid md:grid-cols-2 lg:grid-cols-3 items-stretch gap-10 my-10"
+        >
+          <article
+            class="h-full flex flex-col shadow-2xl rounded-2xl transform transition-transform duration-300 ease-in-out hover:scale-105"
+          >
+            <img
+              src="./mocha-overcoat.jpg"
+              alt="man wearing mocha-overcoat"
+              class="rounded-2xl"
+            />
+
+            <div class="h-full flex flex-col px-4">
+              <h2
+                class="text-2xl text-yellow-500 mt-5 relative inline-block cursor-pointer after:content-[''] after:absolute after:left-0 after:bottom-0 mb-2 after:h-[3px] after:w-0 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full"
+              >
+                Majestic Vintage Mocha Overcoat
+              </h2>
+              <p class="text-xl font-bold mb-3 text-yellow-600">$129.99</p>
+              <p class="text-lg mb-8">
+                Channel timeless sophistication with this stunning mocha
+                overcoat. Crafted for the discerning gentleman who appreciates
+                the fine blend of vintage charm and modern elegance.
+              </p>
+              <button
+                class="mt-auto flex text-lg text-yellow-900 font-semibold ml-auto py-2 px-4 my-5 bg-yellow-500 rounded-xl animate-pulse"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="h-full flex flex-col shadow-2xl rounded-2xl transform transition-transform duration-300 ease-in-out hover:scale-105"
+          >
+            <img
+              src="./dream-gown.jpg"
+              alt="man wearing mocha-overcoat"
+              class="rounded-2xl"
+            />
+
+            <div class="h-full flex flex-col px-4">
+              <h2
+                class="text-2xl text-yellow-500 mt-5 relative inline-block cursor-pointer after:content-[''] after:absolute after:left-0 after:bottom-0 mb-2 after:h-[3px] after:w-0 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full"
+              >
+                Enchanting Blush Dream Gown
+              </h2>
+              <p class="text-xl font-bold mb-3 text-yellow-600">$189.99</p>
+              <p class="text-lg mb-8">
+                Bask in the glow of elegance with our Enchanting Blush Dream
+                Gown. Embody the regality of a queen with a sweet touch of pink
+                that whispers enchantment. This is the perfect piece for those
+                seeking to create unforgettable moments.
+              </p>
+              <button
+                class="mt-auto flex text-lg text-yellow-900 font-semibold ml-auto py-2 px-4 my-5 bg-yellow-500 rounded-xl animate-pulse"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="h-full flex flex-col shadow-2xl rounded-2xl transform transition-transform duration-300 ease-in-out hover:scale-105"
+          >
+            <img
+              src="./rain-jacket.jpg"
+              alt="man wearing mocha-overcoat"
+              class="rounded-2xl"
+            />
+
+            <div class="h-full flex flex-col px-4">
+              <h2
+                class="text-2xl text-yellow-500 mt-5 relative inline-block cursor-pointer after:content-[''] after:absolute after:left-0 after:bottom-0 mb-2 after:h-[3px] after:w-0 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full"
+              >
+                Vintage Sunshine Rain Jacket
+              </h2>
+              <p class="text-xl font-bold mb-3 text-yellow-600">$49.99</p>
+              <p class="text-lg mb-8">
+                Brace the showers in style! Our Vintage Sunshine Rain Jacket
+                ensures that you stand out, even in the dullest weather. Because
+                rain is never a reason to compromise on your fashion quotient.
+              </p>
+              <button
+                class="mt-auto flex text-lg text-yellow-900 font-semibold ml-auto py-2 px-4 my-5 bg-yellow-500 rounded-xl animate-pulse"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="h-full flex flex-col shadow-2xl rounded-2xl transform transition-transform duration-300 ease-in-out hover:scale-105"
+          >
+            <img
+              src="./merlot-suit.jpg"
+              alt="man wearing mocha-overcoat"
+              class="rounded-2xl"
+            />
+
+            <div class="h-full flex flex-col px-4">
+              <h2
+                class="text-2xl text-yellow-500 mt-5 relative inline-block cursor-pointer after:content-[''] after:absolute after:left-0 after:bottom-0 mb-2 after:h-[3px] after:w-0 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full"
+              >
+                Classic Merlot Business Suit
+              </h2>
+              <p class="text-xl font-bold mb-3 text-yellow-600">$249.99</p>
+              <p class="text-lg mb-8">
+                Step into the boardroom with unmatched confidence in our Classic
+                Merlot Business Suit. Exuding an air of refined class and
+                understated power, it is ideal for the modern executive who
+                values tradition and elegance.
+              </p>
+              <button
+                class="mt-auto flex text-lg text-yellow-900 font-semibold ml-auto py-2 px-4 my-5 bg-yellow-500 rounded-xl animate-pulse"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="h-full flex flex-col shadow-2xl rounded-2xl transform transition-transform duration-300 ease-in-out hover:scale-105"
+          >
+            <img
+              src="./moonlight-dress.jpg"
+              alt="man wearing mocha-overcoat"
+              class="rounded-2xl"
+            />
+
+            <div class="h-full flex flex-col px-4">
+              <h2
+                class="text-2xl text-yellow-500 mt-5 relative inline-block cursor-pointer after:content-[''] after:absolute after:left-0 after:bottom-0 mb-2 after:h-[3px] after:w-0 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full"
+              >
+                Ethereal Moonlight Evening Dress
+              </h2>
+              <p class="text-xl font-bold mb-3 text-yellow-600">$159.99</p>
+              <p class="text-lg mb-8">
+                Sweep the room off its feet in our Ethereal Moonlight Evening
+                Dress. Crafted to mimic the allure of the moonlight, this dress
+                is a nod to those who appreciate subtle glamour and a standout
+                silhouette.
+              </p>
+              <button
+                class="mt-auto flex text-lg text-yellow-900 font-semibold ml-auto py-2 px-4 my-5 bg-yellow-500 rounded-xl animate-pulse"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="h-full flex flex-col shadow-2xl rounded-2xl transform transition-transform duration-300 ease-in-out hover:scale-105"
+          >
+            <img
+              src="./denim-pioneer.jpg"
+              alt="man wearing mocha-overcoat"
+              class="rounded-2xl"
+            />
+
+            <div class="h-full flex flex-col px-4">
+              <h2
+                class="text-2xl text-yellow-500 mt-5 relative inline-block cursor-pointer after:content-[''] after:absolute after:left-0 after:bottom-0 mb-2 after:h-[3px] after:w-0 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full"
+              >
+                Pioneer Rugged Denim Jacket
+              </h2>
+              <p class="text-xl font-bold mb-3 text-yellow-600">$79.99</p>
+              <p class="text-lg mb-8">
+                Our Pioneer Rugged Denim Jacket is a tribute to those who embody
+                the spirit of adventure. Designed with durability and comfort in
+                mind, this jacket is a wardrobe essential for the urban
+                explorer.
+              </p>
+              <button
+                class="mt-auto flex text-lg text-yellow-900 font-semibold ml-auto py-2 px-4 my-5 bg-yellow-500 rounded-xl animate-pulse"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
